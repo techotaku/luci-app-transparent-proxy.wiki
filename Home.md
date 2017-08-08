@@ -16,3 +16,6 @@ Follow its license GPLv3.
 核心部分自 [LuCI for Shadowsocks-libev](https://github.com/shadowsocks/luci-app-shadowsocks) 简化而来。    
 沿用其开源协议 GPLv3。    
 
+### [Get Started](https://github.com/techotaku/luci-app-transparent-proxy/wiki/Get-Started)    
+### [Screenshots](https://github.com/techotaku/luci-app-transparent-proxy/wiki/Screenshots)    
+
