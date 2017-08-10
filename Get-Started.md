@@ -1,6 +1,7 @@
 # Dependencies  
 
 * Required packages:  
+> * [iptables](https://lede-project.org/packages/pkgdata/iptables)  
 > * [dnsmasq-full](https://lede-project.org/packages/pkgdata/dnsmasq-full)  
 > * [ipset](https://lede-project.org/packages/pkgdata/ipset)  
 
